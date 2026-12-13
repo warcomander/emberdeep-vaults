@@ -1,0 +1,1 @@
+{"description":"Emberdeep Vaults — 36 isometric maze vaults, 4 biomes, rotating rune gates, portals, golem wardens and a flood clock. A make.fun maze game entry.","name":"emberdeep-vaults","private":true,"scripts":{"serve":"node serve.ts","test":"node tests/wintest.mjs"},"type":"module"}
